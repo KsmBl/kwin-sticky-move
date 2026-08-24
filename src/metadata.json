@@ -1,0 +1,9 @@
+{
+    "KPlugin": {
+        "Description": "Moves windows that are snapped to the dragged window along with it",
+        "EnabledByDefault": false,
+        "Id": "stickymove",
+        "License": "GPL-2.0-or-later",
+        "Name": "Sticky Move"
+    }
+}

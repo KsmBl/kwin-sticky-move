@@ -1,0 +1,13 @@
+{
+    "KPlugin": {
+        "Description": "Drag windows that are snapped together as one group",
+        "FormFactors": [
+            "desktop"
+        ],
+        "Icon": "preferences-system-windows-move",
+        "Name": "Sticky Window Move"
+    },
+    "X-KDE-Keywords": "sticky,snap,snapped,stuck,group,move,drag,windows,together,glue,tiling",
+    "X-KDE-System-Settings-Parent-Category": "windowmanagement",
+    "X-KDE-Weight": 60
+}

@@ -1,0 +1,6 @@
+File=stickymovepluginsettings.kcfg
+ClassName=StickyMovePluginSettings
+Mutators=true
+DefaultValueGetters=true
+GenerateProperties=true
+ParentInConstructor=true

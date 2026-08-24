@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name="kwinrc" />
+  <group name="StickyMove">
+    <entry name="Modifier" type="String">
+      <label>Modifier key that engages sticky dragging</label>
+      <default>Alt</default>
+    </entry>
+    <entry name="RequireModifier" type="Bool">
+      <label>Only drag the group while the modifier is held</label>
+      <default>true</default>
+    </entry>
+    <entry name="Tolerance" type="Double">
+      <label>Gap between edges that still counts as stuck, in pixels</label>
+      <default>8</default>
+      <min>0</min>
+      <max>64</max>
+    </entry>
+    <entry name="MinOverlap" type="Double">
+      <label>Length two windows must share along an edge, in pixels</label>
+      <default>1</default>
+      <min>0</min>
+      <max>512</max>
+    </entry>
+    <entry name="Transitive" type="Bool">
+      <label>Follow chains of stuck windows</label>
+      <default>true</default>
+    </entry>
+  </group>
+</kcfg>
