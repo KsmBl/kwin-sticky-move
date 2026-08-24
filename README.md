@@ -7,6 +7,8 @@ window, and every window stuck to its edges moves along with it.**
 It follows the chain — if A is stuck to B and B is stuck to C, dragging A moves
 all three. Release the modifier for a normal, single-window drag.
 
+![Plain drag moves one window; holding the key drags the stuck neighbours along](doc/group-drag.svg)
+
 Works on Wayland and X11 (KWin 6.7, tested on 6.7.4 / Arch).
 
 ## Install
@@ -30,6 +32,9 @@ Options:
 
 **System Settings → Window Management → Sticky Window Move** (or `kcmshell6
 kcm_stickymove`) — the module is installed by `install.sh`:
+
+<img src="doc/settings.png" alt="The Sticky Window Move page in System Settings" width="560">
+
 
 * a switch to turn the whole thing on and off (it loads and unloads the plugin
   in the running compositor, so Apply takes effect immediately)
@@ -82,6 +87,8 @@ Two rectangles count as stuck when opposite edges are within `Tolerance` of
 each other **and** they overlap along that edge by more than `MinOverlap`, so
 windows that merely touch at a corner are not dragged in.
 
+![Stuck when edges nearly meet and share a side; not stuck when too far apart or touching only at a corner](doc/stuck-rule.svg)
+
 Windows that are minimised, fullscreen, maximised, quick-tiled, on another
 virtual desktop or activity, or not movable are never picked up as followers.
 
@@ -100,6 +107,7 @@ virtual desktop or activity, or not movable are never picked up as followers.
 ## Files
 
 ```
+doc/                     the images in this file
 src/stickymove.{h,cpp}   the plugin: adjacency, modifier check, group move
 src/main.cpp             KWin plugin factory
 src/metadata.json        plugin id and description
